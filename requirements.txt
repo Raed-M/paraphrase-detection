@@ -1,0 +1,27 @@
+# Packages for paraphrase-comparison.ipynb
+# Python 3.12.10 (64-bit). Versions are the ones the notebook printed and
+# installed in the run that produced the reported results.
+
+# Data handling
+numpy==2.2.6
+pandas==3.0.5
+pyarrow==26.0.1          # needed by pandas.read_parquet
+
+# Traditional models and features
+scipy==1.18.0
+scikit-learn==1.9.1
+nltk==3.10.3             # edit_distance and sentence_bleu only; no NLTK data download needed
+
+# Pretrained BERT embeddings
+torch==2.15.0
+transformers==5.24.1
+tokenizers==0.23.3
+safetensors==0.8.0
+sentence-transformers==6.3.0
+huggingface-hub==2.5.0
+datasets==5.2.0          # imported by the notebook; also usable to download PAWS
+
+# Jupyter (any recent version; does not affect the results)
+notebook
+ipykernel
+ipywidgets
